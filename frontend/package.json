@@ -1,0 +1,8 @@
+{
+  "name": "parkirin-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Parkirin: front-end statis + API serverless (Vercel)",
+  "dependencies": { "express": "^4.19.2", "qrcode": "^1.5.4" },
+  "engines": { "node": ">=18" }
+}
