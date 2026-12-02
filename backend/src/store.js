@@ -42,7 +42,7 @@ function seed() {
   initLocation(3, 'Gedung C', 10, range(1, 10));      // penuh
   // Pengguna demo (email: demo@parkirin.id, sandi: Demo1234)
   const uid = ++seq.user;
-  users.set(uid, { id: uid, name: 'Budi Santoso', email: 'demo@parkirin.id', phone: '081234567890',
+  users.set(uid, { id: uid, name: 'Vale Rosi', email: 'demo@parkirin.id', phone: '081234567890',
                    passwordHash: hashPassword('Demo1234') });
   // 11 booking selesai + 1 booking aktif (Gedung A - Slot 07) = total 12
   for (let i = 0; i < 11; i++) {
