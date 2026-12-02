@@ -268,7 +268,7 @@ function renderTeam() {
     </article>`).join('');
   const body = `
     <section class="team-hero"><h1>Tim Pengembang Parkirin</h1>
-      <p>Mata kuliah CAK3EAB3 Komputasi Awan dan Terdistribusi &middot; Fakultas Informatika, Universitas Telkom.<br>Aplikasi ini di-deploy pada platform PaaS Vercel.</p></section>
+      <p>Mata kuliah CAK3EAB3 Komputasi Awan dan Terdistribusi &middot; Fakultas Informatika, Universitas Telkom Purwokerto.<br>Aplikasi ini di-deploy pada platform PaaS Vercel.</p></section>
     <section class="team-grid">${cards}</section>`;
   if (state.token) return shell('team', body);
   $app.innerHTML = `<header class="navbar"><div class="container"><a href="#/login" style="text-decoration:none">${logo}</a>
